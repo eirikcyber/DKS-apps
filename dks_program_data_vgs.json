@@ -1,753 +1,7 @@
 ﻿{
-    "total":  385,
-    "count":  385,
+    "total":  378,
+    "count":  378,
     "events":  [
-                   {
-                       "id":  541850,
-                       "status":  "scheduled",
-                       "dateStart":  1795423200,
-                       "dateEnd":  1795426800,
-                       "commentForParticipants":  "",
-                       "location":  {
-                                        "name":  "Rosenvilde videregående skole – Auditorium (100)",
-                                        "address":  {
-                                                        "formatted":  "Brynsveien 116, KOLSÅS 1352",
-                                                        "coordinate":  {
-                                                                           "lat":  59.909882361484,
-                                                                           "lng":  10.508601672991
-                                                                       }
-                                                    },
-                                        "phoneNumber":  "+4767174700"
-                                    },
-                       "numberOfStudents":  60,
-                       "numberOfTeachers":  0,
-                       "schools":  {
-                                       "6359":  {
-                                                    "name":  "Rosenvilde videregående skole",
-                                                    "id":  6359,
-                                                    "address":  "Brynsveien 116, KOLSÅS 1352",
-                                                    "phone":  "+47 67 17 47 00",
-                                                    "contactPersons":  [
-                                                                           "Lene Langmo (kulturkontakt), +47 48 21 11 19, audl@afk.no"
-                                                                       ],
-                                                    "branchOfficeName":  "Akershus fylkeskommune",
-                                                    "parentBranchOfficeName":  null
-                                                }
-                                   },
-                       "branchOfficeName":  "Akershus fylkeskommune",
-                       "busAppointments":  [
-
-                                           ],
-                       "participants":  [
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  30,
-                                                "registrationGroup":  {
-                                                                          "name":  "3STA",
-                                                                          "schoolId":  6359
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  30,
-                                                "registrationGroup":  {
-                                                                          "name":  "3STB",
-                                                                          "schoolId":  6359
-                                                                      }
-                                            }
-                                        ],
-                       "production":  {
-                                          "id":  22248,
-                                          "name":  "Justismordets DNA - VGS",
-                                          "subtitle":  "Forfattermøte",
-                                          "groupName":  "Bjørn Olav Jahr ",
-                                          "descriptionShort":  "Tilgjengelig for bestilling h\u0026oslash;st 2026 og v\u0026aring;r 2027.\n\nB\u0026oslash;ker kan endre samfunnet!\u0026nbsp;\n\nGjennom\u0026nbsp;mange \u0026aring;rs\u0026nbsp;arbeid med b\u0026oslash;ker, TV‑produksjoner og podkaster\u0026nbsp;bidro\u0026nbsp;forfatter og journalist Bj\u0026oslash;rn Olav Jahr til at Birgitte Tengs\u0026#39; fetter ble renvasket for drapet p\u0026aring; sin kusine.\u0026nbsp;I tillegg\u0026nbsp;medvirket han\u0026nbsp;til\u0026nbsp;at Viggo Kristiansen slapp ut av fengsel etter 20 \u0026aring;rs urettmessig soning for drapene i Baneheia.\u0026nbsp;\u0026nbsp;\u0026nbsp;\n\u0026nbsp;\u0026nbsp;\u0026nbsp;\nJahr tar elevene med p\u0026aring; alle faser av et justismord.\u0026nbsp;Han\u0026nbsp;viser\u0026nbsp;hvordan\u0026nbsp;fordypning\u0026nbsp;i et\u0026nbsp;materiale\u0026nbsp;kan\u0026nbsp;utfordre og endre sannheter.\u0026nbsp;Ikke minst viser han\u0026nbsp;at kritisk\u0026nbsp;tenking\u0026nbsp;og evnen til \u0026aring; erkjenne feil\u0026nbsp;er\u0026nbsp;medisinen for \u0026aring; motvirke\u0026nbsp;noe av\u0026nbsp;det verste som kan ramme et menneske\u0026nbsp;- \u0026aring; bli\u0026nbsp;uskyldig\u0026nbsp;d\u0026oslash;mt.\u0026nbsp;\u0026nbsp;\n",
-                                          "yearLevelMinimum":  11,
-                                          "yearLevelMaximum":  13,
-                                          "culturalExpressions":  [
-                                                                      {
-                                                                          "id":  4,
-                                                                          "name":  "Litteratur",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Litteratur",
-                                                                                                        "nn":  "Litteratur",
-                                                                                                        "en":  "Literature"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "litteratur",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/litteratur-i-dks/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      }
-                                                                  ],
-                                          "thumbnail":  "https://storage.googleapis.com/kulturtanken-public/thumbnails/a815becf68ad2bb0270db3d51d586cd9.jpg",
-                                          "branchOffice":  "Akershus fylkeskommune",
-                                          "academicYears":  [
-                                                                {
-                                                                    "id":  10,
-                                                                    "name":  "2026/2027"
-                                                                }
-                                                            ],
-                                          "isRegistrationOffer":  false,
-                                          "events":  [
-
-                                                     ]
-                                      },
-                       "schoolEventParticipantStatus":  null
-                   },
-                   {
-                       "id":  542036,
-                       "status":  "scheduled",
-                       "dateStart":  1795423800,
-                       "dateEnd":  1795426500,
-                       "commentForParticipants":  "",
-                       "location":  {
-                                        "name":  "Ås videregående skole – Auditorium m/kinolerret (200)",
-                                        "address":  {
-                                                        "formatted":  "Gamle Hogstvetvei 9, ÅS 1435",
-                                                        "coordinate":  {
-                                                                           "lat":  59.663251764067,
-                                                                           "lng":  10.795760017344
-                                                                       }
-                                                    },
-                                        "phoneNumber":  "+4764975700"
-                                    },
-                       "numberOfStudents":  72,
-                       "numberOfTeachers":  0,
-                       "schools":  {
-                                       "6362":  {
-                                                    "name":  "Ås videregående skole",
-                                                    "id":  6362,
-                                                    "address":  "Gamle Hogstvetvei 9, ÅS 1435",
-                                                    "phone":  "+47 64 97 57 00",
-                                                    "contactPersons":  [
-                                                                           "Kristine Skjeslien, +47 97 59 18 89, kristiskje@afk.no",
-                                                                           "Ellen Margrethe Eriksen (tilrettelagt), +47 91 78 57 33, ellener@afk.no",
-                                                                           "Gunlaug  Skjortnes (kulturkontakt ordinær), gunlaugs@viken.no",
-                                                                           "siv Merete Kvalbein, +47 48 09 34 30, sivkv@afk.no",
-                                                                           "Bjørn Peter Anderstrøm, +47 92 04 47 64, bjornan@afk.no"
-                                                                       ],
-                                                    "branchOfficeName":  "Akershus fylkeskommune",
-                                                    "parentBranchOfficeName":  null
-                                                }
-                                   },
-                       "branchOfficeName":  "Akershus fylkeskommune",
-                       "busAppointments":  [
-
-                                           ],
-                       "participants":  [
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  12,
-                                                "registrationGroup":  {
-                                                                          "name":  "2BLA",
-                                                                          "schoolId":  6362
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  12,
-                                                "registrationGroup":  {
-                                                                          "name":  "2DEA",
-                                                                          "schoolId":  6362
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  12,
-                                                "registrationGroup":  {
-                                                                          "name":  "2DEB",
-                                                                          "schoolId":  6362
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  12,
-                                                "registrationGroup":  {
-                                                                          "name":  "2ELA",
-                                                                          "schoolId":  6362
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  12,
-                                                "registrationGroup":  {
-                                                                          "name":  "2ELB",
-                                                                          "schoolId":  6362
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  12,
-                                                "registrationGroup":  {
-                                                                          "name":  "2ELC",
-                                                                          "schoolId":  6362
-                                                                      }
-                                            }
-                                        ],
-                       "production":  {
-                                          "id":  23050,
-                                          "name":  "Kunsten å forestille seg det umulige - VGS",
-                                          "subtitle":  "Forfattermøte",
-                                          "groupName":  "Bjørn Vatne",
-                                          "descriptionShort":  "Tilgjengelig for bestilling i uke 46 og 48.\u0026nbsp;\n\nScience\u0026nbsp;fiction‑litteraturen har alltid fungert som et speil for teknologisk utvikling.\u0026nbsp;Den har hjulpet oss med \u0026aring; tenke nytt om samtiden, og forberedt oss p\u0026aring; framtiden. Men hva n\u0026aring;? F\u0026oslash;rer utvikling av kunstig intelligens til at virkeligheten snart tar igjen fiksjonen?\u0026nbsp;\n\nForfatter Bj\u0026oslash;rn Vatne har skrevet dystopien \u0026ldquo;Nullingen av Paul Abel\u0026rdquo;. Den handler om en framtid der alle nordmenn er fysisk\u0026nbsp;tilkoblet\u0026nbsp;datanettverket\u0026nbsp;Sjalken\u0026nbsp;- et system som i feil hender kan bli et farlig maktmiddel.\u0026nbsp;Vatne tar elevene med inn i arbeidet med boka og oppdagelsen av at den framtiden han skrev om, kanskje alt er her.\u0026nbsp;\u0026nbsp;\n",
-                                          "yearLevelMinimum":  11,
-                                          "yearLevelMaximum":  13,
-                                          "culturalExpressions":  [
-                                                                      {
-                                                                          "id":  4,
-                                                                          "name":  "Litteratur",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Litteratur",
-                                                                                                        "nn":  "Litteratur",
-                                                                                                        "en":  "Literature"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "litteratur",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/litteratur-i-dks/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      }
-                                                                  ],
-                                          "thumbnail":  "https://storage.googleapis.com/kulturtanken-public/thumbnails/a93667143c28c5602abd3c9b5aaf058a.jpg",
-                                          "branchOffice":  "Akershus fylkeskommune",
-                                          "academicYears":  [
-                                                                {
-                                                                    "id":  10,
-                                                                    "name":  "2026/2027"
-                                                                }
-                                                            ],
-                                          "isRegistrationOffer":  false,
-                                          "events":  [
-
-                                                     ]
-                                      },
-                       "schoolEventParticipantStatus":  null
-                   },
-                   {
-                       "id":  532199,
-                       "status":  "scheduled",
-                       "dateStart":  1795424400,
-                       "dateEnd":  1795426200,
-                       "commentForParticipants":  "",
-                       "location":  {
-                                        "name":  "Viti skole avdeling Østbytunet",
-                                        "address":  {
-                                                        "formatted":  "Østbytunveien 27, Fjellhammer 1474",
-                                                        "coordinate":  {
-                                                                           "lat":  59.9340341,
-                                                                           "lng":  10.9944094
-                                                                       }
-                                                    },
-                                        "phoneNumber":  "+4793458276"
-                                    },
-                       "numberOfStudents":  4,
-                       "numberOfTeachers":  0,
-                       "schools":  {
-                                       "8009":  {
-                                                    "name":  "Viti skole avdeling Østbytunet",
-                                                    "id":  8009,
-                                                    "address":  "Østbytunveien 27, Fjellhammer 1474",
-                                                    "phone":  "+47 93 45 82 76",
-                                                    "contactPersons":  [
-                                                                           "Malin Skodje, +47 93 45 82 76, malinskod@afk.no"
-                                                                       ],
-                                                    "branchOfficeName":  "Akershus fylkeskommune",
-                                                    "parentBranchOfficeName":  null
-                                                }
-                                   },
-                       "branchOfficeName":  "Akershus fylkeskommune",
-                       "busAppointments":  [
-
-                                           ],
-                       "participants":  [
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  2,
-                                                "registrationGroup":  {
-                                                                          "name":  "4",
-                                                                          "schoolId":  8009
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  2,
-                                                "registrationGroup":  {
-                                                                          "name":  "9",
-                                                                          "schoolId":  8009
-                                                                      }
-                                            }
-                                        ],
-                       "production":  {
-                                          "id":  23585,
-                                          "name":  "Filmtriks - tilrettelagt",
-                                          "subtitle":  "et mini-verksted som passer alle elever",
-                                          "groupName":  "Michael Renjo",
-                                          "descriptionShort":  "Et mini-verksted for alle funksjonsniv\u0026aring;er hvor vi tester ut kule filmtriks p\u0026aring; direkten!\n\nOpplegget tilpasses de enkelte elevene og best\u0026aring;r av eksempler p\u0026aring; triks og hvordan de kan gjenskapes foran kamera, alt under ledelse av filmskaper Michael. Verkstedet er fleksibelt p\u0026aring; den m\u0026aring;ten at elevene selv kan komme med ideer til hvordan triksene skal gjennomf\u0026oslash;res. Samtidig f\u0026oslash;lger Michael en erfaringsbasert plan, med det han vet fungerer best.\n\nSammen skaper vi umulige, absurde og veldig kule ting til kamera.\n\n\u0026nbsp;\n\nVideohilsen\n\n\n\n\n\nTekst til ukeplanen\n\nDenne uken f\u0026aring;r elevene v\u0026aelig;re med p\u0026aring; et mini-verkstedet \u0026quot;Filmtriks\u0026quot; Opplevelsen leveres av Den kulturelle skolesekken i Akershus.\n",
-                                          "yearLevelMinimum":  1,
-                                          "yearLevelMaximum":  13,
-                                          "culturalExpressions":  [
-                                                                      {
-                                                                          "id":  3,
-                                                                          "name":  "Film",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Film",
-                                                                                                        "nn":  "Film",
-                                                                                                        "en":  "Film"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "film",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/film-i-den-kulturelle-skolesekken/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      }
-                                                                  ],
-                                          "thumbnail":  "https://storage.googleapis.com/kulturtanken-public/thumbnails/a4f9b69dc839ce04ec43e76fcd7f3bca.jpg",
-                                          "branchOffice":  "Akershus fylkeskommune",
-                                          "academicYears":  [
-                                                                {
-                                                                    "id":  10,
-                                                                    "name":  "2026/2027"
-                                                                }
-                                                            ],
-                                          "isRegistrationOffer":  false,
-                                          "events":  [
-
-                                                     ]
-                                      },
-                       "schoolEventParticipantStatus":  null
-                   },
-                   {
-                       "id":  544827,
-                       "status":  "canceled_by_school",
-                       "dateStart":  1795424400,
-                       "dateEnd":  1795429800,
-                       "commentForParticipants":  "",
-                       "location":  {
-                                        "name":  "Frogn videregående skole",
-                                        "address":  {
-                                                        "formatted":  "Holtbråtveien 51, DRØBAK 1449",
-                                                        "coordinate":  {
-                                                                           "lat":  59.692401949527,
-                                                                           "lng":  10.660596784576
-                                                                       }
-                                                    },
-                                        "phoneNumber":  "+4764937500"
-                                    },
-                       "numberOfStudents":  103,
-                       "numberOfTeachers":  0,
-                       "schools":  {
-                                       "6380":  {
-                                                    "name":  "Frogn videregående skole",
-                                                    "id":  6380,
-                                                    "address":  "Holtbråtveien 51, DRØBAK 1449",
-                                                    "phone":  "+47 64 93 75 00",
-                                                    "contactPersons":  [
-                                                                           "Erica Rae  Reagan-Harham, +47 40 45 61 02, ericar@afk.no"
-                                                                       ],
-                                                    "branchOfficeName":  "Akershus fylkeskommune",
-                                                    "parentBranchOfficeName":  null
-                                                }
-                                   },
-                       "branchOfficeName":  "Akershus fylkeskommune",
-                       "busAppointments":  [
-
-                                           ],
-                       "participants":  [
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  26,
-                                                "registrationGroup":  {
-                                                                          "name":  "3BUS",
-                                                                          "schoolId":  6380
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  22,
-                                                "registrationGroup":  {
-                                                                          "name":  "3IDA",
-                                                                          "schoolId":  6380
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  25,
-                                                "registrationGroup":  {
-                                                                          "name":  "3STA",
-                                                                          "schoolId":  6380
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  30,
-                                                "registrationGroup":  {
-                                                                          "name":  "3STB",
-                                                                          "schoolId":  6380
-                                                                      }
-                                            }
-                                        ],
-                       "production":  {
-                                          "id":  23392,
-                                          "name":  "Animalia - VGS",
-                                          "subtitle":  "Fra Scifi roman til kortfilm – en adaptasjon (uke 47\u002648) ",
-                                          "groupName":  "Øystein Stene og Marius Rolfsvåg",
-                                          "descriptionShort":  "Vi befinner oss i en framtid der naturen har tatt byene tilbake. Menneskene har blitt som dyr, bortsett fra noen f\u0026aring; som bor i hermetisk lukkede bydeler. N\u0026aring;r Alm blir sendt ut for \u0026aring; berge et uf\u0026oslash;dt barn, oppdager hun menneskeligheten i dyrene \u0026ndash; og dyret i seg selv.\u0026nbsp;\n\nDen handlingsdrevne kortfilmen er basert p\u0026aring; en sekvens fra boka \u0026laquo;Pustens lov\u0026raquo;. Forfatter \u0026Oslash;ystein Stene og regiss\u0026oslash;r Marius Rolfsv\u0026aring;g m\u0026oslash;ter elevene, og viser hvordan roman blir til film. F\u0026oslash;r visning inviterer de elevene til \u0026aring; danne seg et bilde av filmens univers, gjennom korte utdrag fra lydbok-versjonen.\u0026nbsp;Filmen ber\u0026oslash;rer temaer som dehumanisering, etikk og makt.\n\n\n\n\n\n\u0026nbsp;Vgs elever p\u0026aring; Arena film (nasjonal visningsarena) gav filmen h\u0026oslash;y score og sa bl.a. at den \u0026laquo;s\u0026aring; godt ut\u0026raquo;. Filmen vant ogs\u0026aring; publikumsprisen p\u0026aring; prestisjetunge Trieste Science+Fiction Festival.\n\n\nSe mer om opplegget med \u0026Oslash;ystein og Marius:\n\n\n\n\n\n\n\u0026nbsp;\n",
-                                          "yearLevelMinimum":  11,
-                                          "yearLevelMaximum":  13,
-                                          "culturalExpressions":  [
-                                                                      {
-                                                                          "id":  3,
-                                                                          "name":  "Film",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Film",
-                                                                                                        "nn":  "Film",
-                                                                                                        "en":  "Film"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "film",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/film-i-den-kulturelle-skolesekken/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      }
-                                                                  ],
-                                          "thumbnail":  "https://storage.googleapis.com/kulturtanken-public/thumbnails/a0a10fe8725faccf6691c6b5bb4f49c7.jpg",
-                                          "branchOffice":  "Akershus fylkeskommune",
-                                          "academicYears":  [
-                                                                {
-                                                                    "id":  10,
-                                                                    "name":  "2026/2027"
-                                                                }
-                                                            ],
-                                          "isRegistrationOffer":  false,
-                                          "events":  [
-
-                                                     ]
-                                      },
-                       "schoolEventParticipantStatus":  null
-                   },
-                   {
-                       "id":  542037,
-                       "status":  "scheduled",
-                       "dateStart":  1795431600,
-                       "dateEnd":  1795434300,
-                       "commentForParticipants":  "",
-                       "location":  {
-                                        "name":  "Ås videregående skole – Auditorium m/kinolerret (200)",
-                                        "address":  {
-                                                        "formatted":  "Gamle Hogstvetvei 9, ÅS 1435",
-                                                        "coordinate":  {
-                                                                           "lat":  59.663251764067,
-                                                                           "lng":  10.795760017344
-                                                                       }
-                                                    },
-                                        "phoneNumber":  "+4764975700"
-                                    },
-                       "numberOfStudents":  76,
-                       "numberOfTeachers":  0,
-                       "schools":  {
-                                       "6362":  {
-                                                    "name":  "Ås videregående skole",
-                                                    "id":  6362,
-                                                    "address":  "Gamle Hogstvetvei 9, ÅS 1435",
-                                                    "phone":  "+47 64 97 57 00",
-                                                    "contactPersons":  [
-                                                                           "Kristine Skjeslien, +47 97 59 18 89, kristiskje@afk.no",
-                                                                           "Ellen Margrethe Eriksen (tilrettelagt), +47 91 78 57 33, ellener@afk.no",
-                                                                           "Gunlaug  Skjortnes (kulturkontakt ordinær), gunlaugs@viken.no",
-                                                                           "siv Merete Kvalbein, +47 48 09 34 30, sivkv@afk.no",
-                                                                           "Bjørn Peter Anderstrøm, +47 92 04 47 64, bjornan@afk.no"
-                                                                       ],
-                                                    "branchOfficeName":  "Akershus fylkeskommune",
-                                                    "parentBranchOfficeName":  null
-                                                }
-                                   },
-                       "branchOfficeName":  "Akershus fylkeskommune",
-                       "busAppointments":  [
-
-                                           ],
-                       "participants":  [
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  15,
-                                                "registrationGroup":  {
-                                                                          "name":  "2AMKA",
-                                                                          "schoolId":  6362
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  16,
-                                                "registrationGroup":  {
-                                                                          "name":  "2KJA",
-                                                                          "schoolId":  6362
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  15,
-                                                "registrationGroup":  {
-                                                                          "name":  "2KJB",
-                                                                          "schoolId":  6362
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  15,
-                                                "registrationGroup":  {
-                                                                          "name":  "2KVA",
-                                                                          "schoolId":  6362
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  15,
-                                                "registrationGroup":  {
-                                                                          "name":  "2PIA",
-                                                                          "schoolId":  6362
-                                                                      }
-                                            }
-                                        ],
-                       "production":  {
-                                          "id":  23050,
-                                          "name":  "Kunsten å forestille seg det umulige - VGS",
-                                          "subtitle":  "Forfattermøte",
-                                          "groupName":  "Bjørn Vatne",
-                                          "descriptionShort":  "Tilgjengelig for bestilling i uke 46 og 48.\u0026nbsp;\n\nScience\u0026nbsp;fiction‑litteraturen har alltid fungert som et speil for teknologisk utvikling.\u0026nbsp;Den har hjulpet oss med \u0026aring; tenke nytt om samtiden, og forberedt oss p\u0026aring; framtiden. Men hva n\u0026aring;? F\u0026oslash;rer utvikling av kunstig intelligens til at virkeligheten snart tar igjen fiksjonen?\u0026nbsp;\n\nForfatter Bj\u0026oslash;rn Vatne har skrevet dystopien \u0026ldquo;Nullingen av Paul Abel\u0026rdquo;. Den handler om en framtid der alle nordmenn er fysisk\u0026nbsp;tilkoblet\u0026nbsp;datanettverket\u0026nbsp;Sjalken\u0026nbsp;- et system som i feil hender kan bli et farlig maktmiddel.\u0026nbsp;Vatne tar elevene med inn i arbeidet med boka og oppdagelsen av at den framtiden han skrev om, kanskje alt er her.\u0026nbsp;\u0026nbsp;\n",
-                                          "yearLevelMinimum":  11,
-                                          "yearLevelMaximum":  13,
-                                          "culturalExpressions":  [
-                                                                      {
-                                                                          "id":  4,
-                                                                          "name":  "Litteratur",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Litteratur",
-                                                                                                        "nn":  "Litteratur",
-                                                                                                        "en":  "Literature"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "litteratur",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/litteratur-i-dks/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      }
-                                                                  ],
-                                          "thumbnail":  "https://storage.googleapis.com/kulturtanken-public/thumbnails/a93667143c28c5602abd3c9b5aaf058a.jpg",
-                                          "branchOffice":  "Akershus fylkeskommune",
-                                          "academicYears":  [
-                                                                {
-                                                                    "id":  10,
-                                                                    "name":  "2026/2027"
-                                                                }
-                                                            ],
-                                          "isRegistrationOffer":  false,
-                                          "events":  [
-
-                                                     ]
-                                      },
-                       "schoolEventParticipantStatus":  null
-                   },
-                   {
-                       "id":  544828,
-                       "status":  "canceled_by_school",
-                       "dateStart":  1795431600,
-                       "dateEnd":  1795437000,
-                       "commentForParticipants":  "",
-                       "location":  {
-                                        "name":  "Frogn videregående skole",
-                                        "address":  {
-                                                        "formatted":  "Holtbråtveien 51, DRØBAK 1449",
-                                                        "coordinate":  {
-                                                                           "lat":  59.692401949527,
-                                                                           "lng":  10.660596784576
-                                                                       }
-                                                    },
-                                        "phoneNumber":  "+4764937500"
-                                    },
-                       "numberOfStudents":  76,
-                       "numberOfTeachers":  0,
-                       "schools":  {
-                                       "6380":  {
-                                                    "name":  "Frogn videregående skole",
-                                                    "id":  6380,
-                                                    "address":  "Holtbråtveien 51, DRØBAK 1449",
-                                                    "phone":  "+47 64 93 75 00",
-                                                    "contactPersons":  [
-                                                                           "Erica Rae  Reagan-Harham, +47 40 45 61 02, ericar@afk.no"
-                                                                       ],
-                                                    "branchOfficeName":  "Akershus fylkeskommune",
-                                                    "parentBranchOfficeName":  null
-                                                }
-                                   },
-                       "branchOfficeName":  "Akershus fylkeskommune",
-                       "busAppointments":  [
-
-                                           ],
-                       "participants":  [
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  26,
-                                                "registrationGroup":  {
-                                                                          "name":  "3STC",
-                                                                          "schoolId":  6380
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  23,
-                                                "registrationGroup":  {
-                                                                          "name":  "3STD",
-                                                                          "schoolId":  6380
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  27,
-                                                "registrationGroup":  {
-                                                                          "name":  "3STE",
-                                                                          "schoolId":  6380
-                                                                      }
-                                            }
-                                        ],
-                       "production":  {
-                                          "id":  23392,
-                                          "name":  "Animalia - VGS",
-                                          "subtitle":  "Fra Scifi roman til kortfilm – en adaptasjon (uke 47\u002648) ",
-                                          "groupName":  "Øystein Stene og Marius Rolfsvåg",
-                                          "descriptionShort":  "Vi befinner oss i en framtid der naturen har tatt byene tilbake. Menneskene har blitt som dyr, bortsett fra noen f\u0026aring; som bor i hermetisk lukkede bydeler. N\u0026aring;r Alm blir sendt ut for \u0026aring; berge et uf\u0026oslash;dt barn, oppdager hun menneskeligheten i dyrene \u0026ndash; og dyret i seg selv.\u0026nbsp;\n\nDen handlingsdrevne kortfilmen er basert p\u0026aring; en sekvens fra boka \u0026laquo;Pustens lov\u0026raquo;. Forfatter \u0026Oslash;ystein Stene og regiss\u0026oslash;r Marius Rolfsv\u0026aring;g m\u0026oslash;ter elevene, og viser hvordan roman blir til film. F\u0026oslash;r visning inviterer de elevene til \u0026aring; danne seg et bilde av filmens univers, gjennom korte utdrag fra lydbok-versjonen.\u0026nbsp;Filmen ber\u0026oslash;rer temaer som dehumanisering, etikk og makt.\n\n\n\n\n\n\u0026nbsp;Vgs elever p\u0026aring; Arena film (nasjonal visningsarena) gav filmen h\u0026oslash;y score og sa bl.a. at den \u0026laquo;s\u0026aring; godt ut\u0026raquo;. Filmen vant ogs\u0026aring; publikumsprisen p\u0026aring; prestisjetunge Trieste Science+Fiction Festival.\n\n\nSe mer om opplegget med \u0026Oslash;ystein og Marius:\n\n\n\n\n\n\n\u0026nbsp;\n",
-                                          "yearLevelMinimum":  11,
-                                          "yearLevelMaximum":  13,
-                                          "culturalExpressions":  [
-                                                                      {
-                                                                          "id":  3,
-                                                                          "name":  "Film",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Film",
-                                                                                                        "nn":  "Film",
-                                                                                                        "en":  "Film"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "film",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/film-i-den-kulturelle-skolesekken/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      }
-                                                                  ],
-                                          "thumbnail":  "https://storage.googleapis.com/kulturtanken-public/thumbnails/a0a10fe8725faccf6691c6b5bb4f49c7.jpg",
-                                          "branchOffice":  "Akershus fylkeskommune",
-                                          "academicYears":  [
-                                                                {
-                                                                    "id":  10,
-                                                                    "name":  "2026/2027"
-                                                                }
-                                                            ],
-                                          "isRegistrationOffer":  false,
-                                          "events":  [
-
-                                                     ]
-                                      },
-                       "schoolEventParticipantStatus":  null
-                   },
-                   {
-                       "id":  541851,
-                       "status":  "scheduled",
-                       "dateStart":  1795434300,
-                       "dateEnd":  1795437900,
-                       "commentForParticipants":  "",
-                       "location":  {
-                                        "name":  "Rosenvilde videregående skole – Auditorium (100)",
-                                        "address":  {
-                                                        "formatted":  "Brynsveien 116, KOLSÅS 1352",
-                                                        "coordinate":  {
-                                                                           "lat":  59.909882361484,
-                                                                           "lng":  10.508601672991
-                                                                       }
-                                                    },
-                                        "phoneNumber":  "+4767174700"
-                                    },
-                       "numberOfStudents":  60,
-                       "numberOfTeachers":  0,
-                       "schools":  {
-                                       "6359":  {
-                                                    "name":  "Rosenvilde videregående skole",
-                                                    "id":  6359,
-                                                    "address":  "Brynsveien 116, KOLSÅS 1352",
-                                                    "phone":  "+47 67 17 47 00",
-                                                    "contactPersons":  [
-                                                                           "Lene Langmo (kulturkontakt), +47 48 21 11 19, audl@afk.no"
-                                                                       ],
-                                                    "branchOfficeName":  "Akershus fylkeskommune",
-                                                    "parentBranchOfficeName":  null
-                                                }
-                                   },
-                       "branchOfficeName":  "Akershus fylkeskommune",
-                       "busAppointments":  [
-
-                                           ],
-                       "participants":  [
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  30,
-                                                "registrationGroup":  {
-                                                                          "name":  "3STC",
-                                                                          "schoolId":  6359
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  30,
-                                                "registrationGroup":  {
-                                                                          "name":  "3STD",
-                                                                          "schoolId":  6359
-                                                                      }
-                                            }
-                                        ],
-                       "production":  {
-                                          "id":  22248,
-                                          "name":  "Justismordets DNA - VGS",
-                                          "subtitle":  "Forfattermøte",
-                                          "groupName":  "Bjørn Olav Jahr ",
-                                          "descriptionShort":  "Tilgjengelig for bestilling h\u0026oslash;st 2026 og v\u0026aring;r 2027.\n\nB\u0026oslash;ker kan endre samfunnet!\u0026nbsp;\n\nGjennom\u0026nbsp;mange \u0026aring;rs\u0026nbsp;arbeid med b\u0026oslash;ker, TV‑produksjoner og podkaster\u0026nbsp;bidro\u0026nbsp;forfatter og journalist Bj\u0026oslash;rn Olav Jahr til at Birgitte Tengs\u0026#39; fetter ble renvasket for drapet p\u0026aring; sin kusine.\u0026nbsp;I tillegg\u0026nbsp;medvirket han\u0026nbsp;til\u0026nbsp;at Viggo Kristiansen slapp ut av fengsel etter 20 \u0026aring;rs urettmessig soning for drapene i Baneheia.\u0026nbsp;\u0026nbsp;\u0026nbsp;\n\u0026nbsp;\u0026nbsp;\u0026nbsp;\nJahr tar elevene med p\u0026aring; alle faser av et justismord.\u0026nbsp;Han\u0026nbsp;viser\u0026nbsp;hvordan\u0026nbsp;fordypning\u0026nbsp;i et\u0026nbsp;materiale\u0026nbsp;kan\u0026nbsp;utfordre og endre sannheter.\u0026nbsp;Ikke minst viser han\u0026nbsp;at kritisk\u0026nbsp;tenking\u0026nbsp;og evnen til \u0026aring; erkjenne feil\u0026nbsp;er\u0026nbsp;medisinen for \u0026aring; motvirke\u0026nbsp;noe av\u0026nbsp;det verste som kan ramme et menneske\u0026nbsp;- \u0026aring; bli\u0026nbsp;uskyldig\u0026nbsp;d\u0026oslash;mt.\u0026nbsp;\u0026nbsp;\n",
-                                          "yearLevelMinimum":  11,
-                                          "yearLevelMaximum":  13,
-                                          "culturalExpressions":  [
-                                                                      {
-                                                                          "id":  4,
-                                                                          "name":  "Litteratur",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Litteratur",
-                                                                                                        "nn":  "Litteratur",
-                                                                                                        "en":  "Literature"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "litteratur",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/litteratur-i-dks/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      }
-                                                                  ],
-                                          "thumbnail":  "https://storage.googleapis.com/kulturtanken-public/thumbnails/a815becf68ad2bb0270db3d51d586cd9.jpg",
-                                          "branchOffice":  "Akershus fylkeskommune",
-                                          "academicYears":  [
-                                                                {
-                                                                    "id":  10,
-                                                                    "name":  "2026/2027"
-                                                                }
-                                                            ],
-                                          "isRegistrationOffer":  false,
-                                          "events":  [
-
-                                                     ]
-                                      },
-                       "schoolEventParticipantStatus":  null
-                   },
                    {
                        "id":  530870,
                        "status":  "scheduled",
@@ -8079,7 +7333,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -8362,7 +7616,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -8480,7 +7734,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -8908,7 +8162,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -9129,7 +8383,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -9430,7 +8684,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -9525,7 +8779,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -9857,7 +9111,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -10071,7 +9325,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -10374,7 +9628,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -10578,7 +9832,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -10790,7 +10044,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -11002,7 +10256,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -11106,7 +10360,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -11202,7 +10456,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -11457,7 +10711,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -11673,7 +10927,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -11857,7 +11111,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -11954,7 +11208,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -12244,7 +11498,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -12664,7 +11918,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -12760,7 +12014,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -13000,7 +12254,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -13711,7 +12965,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -13943,7 +13197,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -14643,7 +13897,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -14865,7 +14119,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798070400.671a3c09daf6c786a8aee1eb24feb71c9e7b155efbda14e17addfa629b6297b7\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8603381%3Fsubpath%3Dd674968-4627-4b64-8737-eac97618a98a.jpg\u0026filetoken=1798156800.142ed32a54e5e691d135ccd9052d8a7cd36e384895b0870ffca888d7f094f0c5\u0026productionId=24144\u0026attachmentId=188343\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -21885,7 +21139,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798070400.ce429c136ee6a9be88d45b83530535386481a242c0c2279dc594873d8c3d6264\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798156800.1b0af3329c88187c3089d70773da4cad31eb239a7098dd75da7e94f6f239f833\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -22069,7 +21323,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798070400.ce429c136ee6a9be88d45b83530535386481a242c0c2279dc594873d8c3d6264\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798156800.1b0af3329c88187c3089d70773da4cad31eb239a7098dd75da7e94f6f239f833\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -22786,7 +22040,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798070400.ce429c136ee6a9be88d45b83530535386481a242c0c2279dc594873d8c3d6264\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798156800.1b0af3329c88187c3089d70773da4cad31eb239a7098dd75da7e94f6f239f833\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -23631,7 +22885,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798070400.ce429c136ee6a9be88d45b83530535386481a242c0c2279dc594873d8c3d6264\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798156800.1b0af3329c88187c3089d70773da4cad31eb239a7098dd75da7e94f6f239f833\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -24425,7 +23679,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798070400.ce429c136ee6a9be88d45b83530535386481a242c0c2279dc594873d8c3d6264\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798156800.1b0af3329c88187c3089d70773da4cad31eb239a7098dd75da7e94f6f239f833\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -25105,7 +24359,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798070400.ce429c136ee6a9be88d45b83530535386481a242c0c2279dc594873d8c3d6264\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798156800.1b0af3329c88187c3089d70773da4cad31eb239a7098dd75da7e94f6f239f833\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -26703,7 +25957,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798070400.ce429c136ee6a9be88d45b83530535386481a242c0c2279dc594873d8c3d6264\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798156800.1b0af3329c88187c3089d70773da4cad31eb239a7098dd75da7e94f6f239f833\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -28335,7 +27589,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798070400.ce429c136ee6a9be88d45b83530535386481a242c0c2279dc594873d8c3d6264\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798156800.1b0af3329c88187c3089d70773da4cad31eb239a7098dd75da7e94f6f239f833\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -30018,7 +29272,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798070400.ce429c136ee6a9be88d45b83530535386481a242c0c2279dc594873d8c3d6264\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798156800.1b0af3329c88187c3089d70773da4cad31eb239a7098dd75da7e94f6f239f833\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -31285,7 +30539,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798070400.ce429c136ee6a9be88d45b83530535386481a242c0c2279dc594873d8c3d6264\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798156800.1b0af3329c88187c3089d70773da4cad31eb239a7098dd75da7e94f6f239f833\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -31775,7 +31029,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798070400.ce429c136ee6a9be88d45b83530535386481a242c0c2279dc594873d8c3d6264\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798156800.1b0af3329c88187c3089d70773da4cad31eb239a7098dd75da7e94f6f239f833\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -32335,7 +31589,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798070400.ce429c136ee6a9be88d45b83530535386481a242c0c2279dc594873d8c3d6264\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F8981589%3Fsubpath%3D489c6e1-32b6-42df-bad8-ed863c7bee38.jpg\u0026filetoken=1798156800.1b0af3329c88187c3089d70773da4cad31eb239a7098dd75da7e94f6f239f833\u0026productionId=23579\u0026attachmentId=192353\u0026preview",
                                           "branchOffice":  "Akershus fylkeskommune",
                                           "academicYears":  [
                                                                 {
@@ -41645,5 +40899,5 @@
                ],
     "hasMore":  false,
     "loaded":  2000,
-    "hentTidspunkt":  "2026-11-23T06:27:41Z"
+    "hentTidspunkt":  "2026-11-24T06:27:30Z"
 }
