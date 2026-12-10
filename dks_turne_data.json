@@ -1,531 +1,7 @@
 ﻿{
-    "total":  410,
-    "count":  410,
+    "total":  406,
+    "count":  406,
     "events":  [
-                   {
-                       "id":  523069,
-                       "status":  "scheduled",
-                       "dateStart":  1796803200,
-                       "dateEnd":  1796805300,
-                       "commentForParticipants":  "",
-                       "location":  {
-                                        "name":  "Jansløkka skole – Gymsal - Jansløkka Skole",
-                                        "address":  {
-                                                        "formatted":  "Semsveien 205, Asker 1384",
-                                                        "coordinate":  {
-                                                                           "lat":  59.848773932614,
-                                                                           "lng":  10.442089413468
-                                                                       }
-                                                    },
-                                        "phoneNumber":  "+4766715570"
-                                    },
-                       "numberOfStudents":  129,
-                       "numberOfTeachers":  0,
-                       "schools":  {
-                                       "3390":  {
-                                                    "name":  "Jansløkka skole",
-                                                    "id":  3390,
-                                                    "address":  "Semsveien 205, Asker 1384",
-                                                    "phone":  "+47 66 71 55 70",
-                                                    "contactPersons":  [
-                                                                           "Marit Melås, +47 91 74 46 28, mmelas@asker.kommune.no"
-                                                                       ],
-                                                    "branchOfficeName":  "Asker kommune",
-                                                    "parentBranchOfficeName":  "Akershus fylkeskommune"
-                                                }
-                                   },
-                       "branchOfficeName":  "Asker kommune",
-                       "busAppointments":  [
-
-                                           ],
-                       "participants":  [
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  22,
-                                                "registrationGroup":  {
-                                                                          "name":  "4A ",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  21,
-                                                "registrationGroup":  {
-                                                                          "name":  "4C",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  19,
-                                                "registrationGroup":  {
-                                                                          "name":  "3A ",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  16,
-                                                "registrationGroup":  {
-                                                                          "name":  "3B",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  17,
-                                                "registrationGroup":  {
-                                                                          "name":  "2rød",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  17,
-                                                "registrationGroup":  {
-                                                                          "name":  "1 grønn",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  17,
-                                                "registrationGroup":  {
-                                                                          "name":  "2 grønn",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            }
-                                        ],
-                       "production":  {
-                                          "id":  24038,
-                                          "name":  "Sharqi Ensemble - Arabisk musikk fra Midtøsten (1.-4. trinn)",
-                                          "subtitle":  "",
-                                          "groupName":  "",
-                                          "descriptionShort":  "Tre musikere fra ulike land m\u0026oslash;tes gjennom musikken. Inger, Michaela og Shble har alle reist langt for \u0026aring; l\u0026aelig;re, spille og finne sin egen vei som musikere. Sammen danner de Sharqi Ensemble, med musikk inspirert av Midt\u0026oslash;sten.\n\nI konserten f\u0026aring;r elevene h\u0026oslash;re fiolin, trommer og oud \u0026ndash; et strengeinstrument mange kanskje ikke har sett f\u0026oslash;r. Musikken spenner fra rolige melodier og kj\u0026aelig;rlighetssanger til rytmer som f\u0026aring;r kroppen til \u0026aring; ville bevege seg. Elevene f\u0026aring;r ogs\u0026aring; bli med p\u0026aring; en dansende dabke-l\u0026aring;t, og oppleve hvordan musikk kan fortelle om hjem, reiser, fellesskap og nye m\u0026oslash;ter.\n",
-                                          "yearLevelMinimum":  1,
-                                          "yearLevelMaximum":  4,
-                                          "culturalExpressions":  [
-                                                                      {
-                                                                          "id":  1,
-                                                                          "name":  "Musikk",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Musikk",
-                                                                                                        "nn":  "Musikk",
-                                                                                                        "en":  "Music"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "musikk",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/musikk-i-dks/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      },
-                                                                      {
-                                                                          "id":  5,
-                                                                          "name":  "Kulturarv",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Kulturarv",
-                                                                                                        "nn":  "Kulturarv",
-                                                                                                        "en":  "Cultural heritage"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "kulturarv",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/kulturarv-i-dks/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      },
-                                                                      {
-                                                                          "id":  2,
-                                                                          "name":  "Scenekunst",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Scenekunst",
-                                                                                                        "nn":  "Scenekunst",
-                                                                                                        "en":  "Performing arts"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "scenekunst",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/scenekunst-i-dks/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      }
-                                                                  ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
-                                          "branchOffice":  "Asker kommune",
-                                          "academicYears":  [
-                                                                {
-                                                                    "id":  10,
-                                                                    "name":  "2026/2027"
-                                                                }
-                                                            ],
-                                          "isRegistrationOffer":  false,
-                                          "events":  [
-
-                                                     ]
-                                      },
-                       "schoolEventParticipantStatus":  null
-                   },
-                   {
-                       "id":  559431,
-                       "status":  "scheduled",
-                       "dateStart":  1796806800,
-                       "dateEnd":  1796809500,
-                       "commentForParticipants":  "",
-                       "location":  {
-                                        "name":  "Askerbibliotekene – Asker bibliotek",
-                                        "address":  {
-                                                        "formatted":  "Strøket 15A, Asker 1383",
-                                                        "coordinate":  {
-                                                                           "lat":  59.836257,
-                                                                           "lng":  10.4333825
-                                                                       }
-                                                    },
-                                        "phoneNumber":  null
-                                    },
-                       "numberOfStudents":  51,
-                       "numberOfTeachers":  0,
-                       "schools":  {
-                                       "3395":  {
-                                                    "name":  "Risenga ungdomsskole",
-                                                    "id":  3395,
-                                                    "address":  " Brages vei 9, Asker 1387",
-                                                    "phone":  "+47 66 71 28 00",
-                                                    "contactPersons":  [
-                                                                           "Line Nordvik, +47 90 84 04 39, line.nordvik@asker.kommune.no"
-                                                                       ],
-                                                    "branchOfficeName":  "Asker kommune",
-                                                    "parentBranchOfficeName":  "Akershus fylkeskommune"
-                                                }
-                                   },
-                       "branchOfficeName":  "Asker kommune",
-                       "busAppointments":  [
-
-                                           ],
-                       "participants":  [
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  28,
-                                                "registrationGroup":  {
-                                                                          "name":  "8D",
-                                                                          "schoolId":  3395
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  23,
-                                                "registrationGroup":  {
-                                                                          "name":  "8F",
-                                                                          "schoolId":  3395
-                                                                      }
-                                            }
-                                        ],
-                       "production":  {
-                                          "id":  24899,
-                                          "name":  "Bare vent (8. trinn)",
-                                          "subtitle":  "Forfattermøte med Neda Alaei",
-                                          "groupName":  "Neda Alaei",
-                                          "descriptionShort":  "Forfatter Neda Alaei skriver om ungdom som ofte blir oversett \u0026ndash; de som m\u0026aring; v\u0026aelig;re sterke n\u0026aring;r alt rundt dem faller sammen. I dette personlige og \u0026aelig;rlige m\u0026oslash;tet med elevene forteller hun hvorfor hun skriver for ungdom, og hvorfor hun velger temaer som barnevern, omsorgssvikt og psykisk uhelse.\n\nN\u0026aring; er Neda Alaei ute med helt fersk ungdomsroman, om den selvsikre, ambisi\u0026oslash;se midpuntket p\u0026aring; en hver fest -\u0026nbsp;Mitra.\u0026nbsp;Hun har\u0026nbsp;verdens beste venninner, og tvinner guttene rundt lillefingeren. Men ogs\u0026aring; Mitra skjuler problemene sine bak den sterke fasaden: Foreldrene skal nemlig skille seg, lillebroren sliter, og ingen ser at Mitra bare tenker p\u0026aring; mat og trening. Dessuten er hennes sosiale plass i venninnegjengen sterkt truet, n\u0026aring; som den ene gutten hun virkelig vil ha, har f\u0026aring;tt seg kj\u0026aelig;reste.\u0026nbsp;\n\nMed bakgrunn som barnevernspedagog og milj\u0026oslash;terapeut har Neda m\u0026oslash;tt mange ungdommer i s\u0026aring;rbare livssituasjoner. Erfaringene tar hun med seg inn i b\u0026oslash;kene sine \u0026ndash;\u0026nbsp;Dette er ikke oss,\u0026nbsp;\u0026Aring; fange luft\u0026nbsp;og\u0026nbsp;P\u0026aring; en betingelse\u0026nbsp;\u0026ndash; som har vunnet flere priser, blant annet Uprisen.\n\nBare vent\u0026nbsp;er Neda Alaeis fjerde ungdomsbok, og binder hele forfatterskapet sammen, med Mitra som bikarakter i de tre forrige b\u0026oslash;kene, som endelig f\u0026aring;r v\u0026aelig;re hovedpersonen.\u0026nbsp;\n\nGjennom h\u0026oslash;ytlesning og samtale skaper Neda et trygt rom for elevene til \u0026aring; stille sp\u0026oslash;rsm\u0026aring;l, reflektere \u0026ndash; og kanskje kjenne seg igjen. Dette er en formidling som treffer, utfordrer og \u0026aring;pner for viktige samtaler ungdom sjelden f\u0026aring;r mulighet til \u0026aring; ha i skoletida.\n",
-                                          "yearLevelMinimum":  8,
-                                          "yearLevelMaximum":  8,
-                                          "culturalExpressions":  [
-                                                                      {
-                                                                          "id":  4,
-                                                                          "name":  "Litteratur",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Litteratur",
-                                                                                                        "nn":  "Litteratur",
-                                                                                                        "en":  "Literature"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "litteratur",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/litteratur-i-dks/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      }
-                                                                  ],
-                                          "thumbnail":  "https://storage.googleapis.com/kulturtanken-public/thumbnails/b8bc90c2abda2f652d8cfb22880293e7.jpg",
-                                          "branchOffice":  "Asker kommune",
-                                          "academicYears":  [
-                                                                {
-                                                                    "id":  10,
-                                                                    "name":  "2026/2027"
-                                                                }
-                                                            ],
-                                          "isRegistrationOffer":  false,
-                                          "events":  [
-
-                                                     ]
-                                      },
-                       "schoolEventParticipantStatus":  null
-                   },
-                   {
-                       "id":  523070,
-                       "status":  "scheduled",
-                       "dateStart":  1796807700,
-                       "dateEnd":  1796809800,
-                       "commentForParticipants":  "",
-                       "location":  {
-                                        "name":  "Jansløkka skole – Gymsal - Jansløkka Skole",
-                                        "address":  {
-                                                        "formatted":  "Semsveien 205, Asker 1384",
-                                                        "coordinate":  {
-                                                                           "lat":  59.848773932614,
-                                                                           "lng":  10.442089413468
-                                                                       }
-                                                    },
-                                        "phoneNumber":  "+4766715570"
-                                    },
-                       "numberOfStudents":  127,
-                       "numberOfTeachers":  0,
-                       "schools":  {
-                                       "3390":  {
-                                                    "name":  "Jansløkka skole",
-                                                    "id":  3390,
-                                                    "address":  "Semsveien 205, Asker 1384",
-                                                    "phone":  "+47 66 71 55 70",
-                                                    "contactPersons":  [
-                                                                           "Marit Melås, +47 91 74 46 28, mmelas@asker.kommune.no"
-                                                                       ],
-                                                    "branchOfficeName":  "Asker kommune",
-                                                    "parentBranchOfficeName":  "Akershus fylkeskommune"
-                                                }
-                                   },
-                       "branchOfficeName":  "Asker kommune",
-                       "busAppointments":  [
-
-                                           ],
-                       "participants":  [
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  22,
-                                                "registrationGroup":  {
-                                                                          "name":  "4B",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  20,
-                                                "registrationGroup":  {
-                                                                          "name":  "3C",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  17,
-                                                "registrationGroup":  {
-                                                                          "name":  "1rød",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  17,
-                                                "registrationGroup":  {
-                                                                          "name":  "1 blå",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  17,
-                                                "registrationGroup":  {
-                                                                          "name":  "2 blå",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  17,
-                                                "registrationGroup":  {
-                                                                          "name":  "1 gul",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  17,
-                                                "registrationGroup":  {
-                                                                          "name":  "2 gul",
-                                                                          "schoolId":  3390
-                                                                      }
-                                            }
-                                        ],
-                       "production":  {
-                                          "id":  24038,
-                                          "name":  "Sharqi Ensemble - Arabisk musikk fra Midtøsten (1.-4. trinn)",
-                                          "subtitle":  "",
-                                          "groupName":  "",
-                                          "descriptionShort":  "Tre musikere fra ulike land m\u0026oslash;tes gjennom musikken. Inger, Michaela og Shble har alle reist langt for \u0026aring; l\u0026aelig;re, spille og finne sin egen vei som musikere. Sammen danner de Sharqi Ensemble, med musikk inspirert av Midt\u0026oslash;sten.\n\nI konserten f\u0026aring;r elevene h\u0026oslash;re fiolin, trommer og oud \u0026ndash; et strengeinstrument mange kanskje ikke har sett f\u0026oslash;r. Musikken spenner fra rolige melodier og kj\u0026aelig;rlighetssanger til rytmer som f\u0026aring;r kroppen til \u0026aring; ville bevege seg. Elevene f\u0026aring;r ogs\u0026aring; bli med p\u0026aring; en dansende dabke-l\u0026aring;t, og oppleve hvordan musikk kan fortelle om hjem, reiser, fellesskap og nye m\u0026oslash;ter.\n",
-                                          "yearLevelMinimum":  1,
-                                          "yearLevelMaximum":  4,
-                                          "culturalExpressions":  [
-                                                                      {
-                                                                          "id":  1,
-                                                                          "name":  "Musikk",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Musikk",
-                                                                                                        "nn":  "Musikk",
-                                                                                                        "en":  "Music"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "musikk",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/musikk-i-dks/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      },
-                                                                      {
-                                                                          "id":  5,
-                                                                          "name":  "Kulturarv",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Kulturarv",
-                                                                                                        "nn":  "Kulturarv",
-                                                                                                        "en":  "Cultural heritage"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "kulturarv",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/kulturarv-i-dks/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      },
-                                                                      {
-                                                                          "id":  2,
-                                                                          "name":  "Scenekunst",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Scenekunst",
-                                                                                                        "nn":  "Scenekunst",
-                                                                                                        "en":  "Performing arts"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "scenekunst",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/scenekunst-i-dks/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      }
-                                                                  ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
-                                          "branchOffice":  "Asker kommune",
-                                          "academicYears":  [
-                                                                {
-                                                                    "id":  10,
-                                                                    "name":  "2026/2027"
-                                                                }
-                                                            ],
-                                          "isRegistrationOffer":  false,
-                                          "events":  [
-
-                                                     ]
-                                      },
-                       "schoolEventParticipantStatus":  null
-                   },
-                   {
-                       "id":  559432,
-                       "status":  "scheduled",
-                       "dateStart":  1796814000,
-                       "dateEnd":  1796816700,
-                       "commentForParticipants":  "",
-                       "location":  {
-                                        "name":  "Askerbibliotekene – Asker bibliotek",
-                                        "address":  {
-                                                        "formatted":  "Strøket 15A, Asker 1383",
-                                                        "coordinate":  {
-                                                                           "lat":  59.836257,
-                                                                           "lng":  10.4333825
-                                                                       }
-                                                    },
-                                        "phoneNumber":  null
-                                    },
-                       "numberOfStudents":  76,
-                       "numberOfTeachers":  0,
-                       "schools":  {
-                                       "3383":  {
-                                                    "name":  "Borgen ungdomsskole",
-                                                    "id":  3383,
-                                                    "address":  "Vardefaret 4, Borgen 1388",
-                                                    "phone":  "+47 66 71 54 00",
-                                                    "contactPersons":  [
-                                                                           "Anne-Marie Christophersen, +47 99 53 30 36, anne-marie.christophersen@asker.kommune.no"
-                                                                       ],
-                                                    "branchOfficeName":  "Asker kommune",
-                                                    "parentBranchOfficeName":  "Akershus fylkeskommune"
-                                                }
-                                   },
-                       "branchOfficeName":  "Asker kommune",
-                       "busAppointments":  [
-
-                                           ],
-                       "participants":  [
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  29,
-                                                "registrationGroup":  {
-                                                                          "name":  "8A",
-                                                                          "schoolId":  3383
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  30,
-                                                "registrationGroup":  {
-                                                                          "name":  "8B",
-                                                                          "schoolId":  3383
-                                                                      }
-                                            },
-                                            {
-                                                "status":  "allocated",
-                                                "numberOfStudents":  17,
-                                                "registrationGroup":  {
-                                                                          "name":  "VKK 8-10 trinn",
-                                                                          "schoolId":  3383
-                                                                      }
-                                            }
-                                        ],
-                       "production":  {
-                                          "id":  24899,
-                                          "name":  "Bare vent (8. trinn)",
-                                          "subtitle":  "Forfattermøte med Neda Alaei",
-                                          "groupName":  "Neda Alaei",
-                                          "descriptionShort":  "Forfatter Neda Alaei skriver om ungdom som ofte blir oversett \u0026ndash; de som m\u0026aring; v\u0026aelig;re sterke n\u0026aring;r alt rundt dem faller sammen. I dette personlige og \u0026aelig;rlige m\u0026oslash;tet med elevene forteller hun hvorfor hun skriver for ungdom, og hvorfor hun velger temaer som barnevern, omsorgssvikt og psykisk uhelse.\n\nN\u0026aring; er Neda Alaei ute med helt fersk ungdomsroman, om den selvsikre, ambisi\u0026oslash;se midpuntket p\u0026aring; en hver fest -\u0026nbsp;Mitra.\u0026nbsp;Hun har\u0026nbsp;verdens beste venninner, og tvinner guttene rundt lillefingeren. Men ogs\u0026aring; Mitra skjuler problemene sine bak den sterke fasaden: Foreldrene skal nemlig skille seg, lillebroren sliter, og ingen ser at Mitra bare tenker p\u0026aring; mat og trening. Dessuten er hennes sosiale plass i venninnegjengen sterkt truet, n\u0026aring; som den ene gutten hun virkelig vil ha, har f\u0026aring;tt seg kj\u0026aelig;reste.\u0026nbsp;\n\nMed bakgrunn som barnevernspedagog og milj\u0026oslash;terapeut har Neda m\u0026oslash;tt mange ungdommer i s\u0026aring;rbare livssituasjoner. Erfaringene tar hun med seg inn i b\u0026oslash;kene sine \u0026ndash;\u0026nbsp;Dette er ikke oss,\u0026nbsp;\u0026Aring; fange luft\u0026nbsp;og\u0026nbsp;P\u0026aring; en betingelse\u0026nbsp;\u0026ndash; som har vunnet flere priser, blant annet Uprisen.\n\nBare vent\u0026nbsp;er Neda Alaeis fjerde ungdomsbok, og binder hele forfatterskapet sammen, med Mitra som bikarakter i de tre forrige b\u0026oslash;kene, som endelig f\u0026aring;r v\u0026aelig;re hovedpersonen.\u0026nbsp;\n\nGjennom h\u0026oslash;ytlesning og samtale skaper Neda et trygt rom for elevene til \u0026aring; stille sp\u0026oslash;rsm\u0026aring;l, reflektere \u0026ndash; og kanskje kjenne seg igjen. Dette er en formidling som treffer, utfordrer og \u0026aring;pner for viktige samtaler ungdom sjelden f\u0026aring;r mulighet til \u0026aring; ha i skoletida.\n",
-                                          "yearLevelMinimum":  8,
-                                          "yearLevelMaximum":  8,
-                                          "culturalExpressions":  [
-                                                                      {
-                                                                          "id":  4,
-                                                                          "name":  "Litteratur",
-                                                                          "nameInternationalized":  {
-                                                                                                        "nb":  "Litteratur",
-                                                                                                        "nn":  "Litteratur",
-                                                                                                        "en":  "Literature"
-                                                                                                    },
-                                                                          "parent":  null,
-                                                                          "parentCulturalExpressionId":  null,
-                                                                          "icon":  "litteratur",
-                                                                          "deleted":  false,
-                                                                          "urlToInfoPage":  "https://www.denkulturelleskolesekken.no/forside/om-dks/litteratur-i-dks/",
-                                                                          "culturalExpressionCategory":  null
-                                                                      }
-                                                                  ],
-                                          "thumbnail":  "https://storage.googleapis.com/kulturtanken-public/thumbnails/b8bc90c2abda2f652d8cfb22880293e7.jpg",
-                                          "branchOffice":  "Asker kommune",
-                                          "academicYears":  [
-                                                                {
-                                                                    "id":  10,
-                                                                    "name":  "2026/2027"
-                                                                }
-                                                            ],
-                                          "isRegistrationOffer":  false,
-                                          "events":  [
-
-                                                     ]
-                                      },
-                       "schoolEventParticipantStatus":  null
-                   },
                    {
                        "id":  559433,
                        "status":  "scheduled",
@@ -737,7 +213,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -971,7 +447,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -1113,7 +589,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -1349,7 +825,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -4446,7 +3922,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -4643,7 +4119,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -4832,7 +4308,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -4918,7 +4394,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -5098,7 +4574,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -5279,7 +4755,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -5366,7 +4842,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -5548,7 +5024,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -5635,7 +5111,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -5840,7 +5316,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -6029,7 +5505,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -6217,7 +5693,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -6303,7 +5779,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -6484,7 +5960,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -6570,7 +6046,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -6750,7 +6226,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -6930,7 +6406,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -7016,7 +6492,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -7196,7 +6672,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -7384,7 +6860,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -7572,7 +7048,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -7658,7 +7134,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -7838,7 +7314,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -8018,7 +7494,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -8106,7 +7582,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -8194,7 +7670,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -8282,7 +7758,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -8370,7 +7846,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -8457,7 +7933,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -17268,7 +16744,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -17370,7 +16846,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -17704,7 +17180,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -17806,7 +17282,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -17997,7 +17473,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -18099,7 +17575,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -18382,7 +17858,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -18617,7 +18093,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -19041,7 +18517,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -19127,7 +18603,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -19546,7 +19022,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -19647,7 +19123,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -19983,7 +19459,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -20069,7 +19545,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -20572,7 +20048,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -20673,7 +20149,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -20853,7 +20329,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -21040,7 +20516,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -21227,7 +20703,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -21313,7 +20789,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -21721,7 +21197,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -22151,7 +21627,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -22386,7 +21862,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -22574,7 +22050,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -22675,7 +22151,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -22761,7 +22237,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -22949,7 +22425,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -23035,7 +22511,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -23232,7 +22708,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -23506,7 +22982,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -23781,7 +23257,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -23883,7 +23359,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -24172,7 +23648,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -24359,7 +23835,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -24546,7 +24022,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -24845,7 +24321,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -25135,7 +24611,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -25236,7 +24712,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -25619,7 +25095,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -25807,7 +25283,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -25908,7 +25384,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -26095,7 +25571,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -26196,7 +25672,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -26556,7 +26032,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -27143,7 +26619,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -27331,7 +26807,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -27609,7 +27085,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -28275,7 +27751,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -28820,7 +28296,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -29312,7 +28788,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -29587,7 +29063,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -29861,7 +29337,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -30407,7 +29883,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -30508,7 +29984,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -30798,7 +30274,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -31138,7 +30614,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -31537,7 +31013,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799452800.da7fb74170aa247243507bc1c1db686d42b22f286b35af5a1108e9882460e4d6\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5933976%3Fsubpath%3D1224ea7a-fef8-49ed-b521-9d32b026e57b.jpg\u0026filetoken=1799539200.78165ca2d7d0df401328e9258158352542279fbaae1df439290ce8f67f30f750\u0026productionId=25021\u0026attachmentId=192195\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -31661,7 +31137,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -31981,7 +31457,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -32129,7 +31605,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -32371,7 +31847,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -32634,7 +32110,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -32877,7 +32353,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -33111,7 +32587,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -33346,7 +32822,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -33676,7 +33152,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -33928,7 +33404,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -34138,7 +33614,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -34349,7 +33825,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -34489,7 +33965,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -34723,7 +34199,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -34957,7 +34433,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -35199,7 +34675,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -35441,7 +34917,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -35683,7 +35159,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -35910,7 +35386,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -36136,7 +35612,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -37973,7 +37449,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -38293,7 +37769,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -38928,7 +38404,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799452800.50f6abe30fd0cdc314bf2c98fccf3329f56714d7e1c0a6f2c58bf5256af0750c\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F5953358%3Fsubpath%3Dabb81f02-dad5-4cb9-bcf0-e4ec86d1ff68.jpg\u0026filetoken=1799539200.1fa4986b88c69b89c5a8d2ac707ab950d3510059e7e0139d310cf9e6dfd3bb01\u0026productionId=24038\u0026attachmentId=187650\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -42767,7 +42243,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -42854,7 +42330,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -42941,7 +42417,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -43027,7 +42503,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -43113,7 +42589,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -43199,7 +42675,7 @@
                                                                           "culturalExpressionCategory":  null
                                                                       }
                                                                   ],
-                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799452800.04cb2ca33312cf1f998d273d320d7e0ba26bd45e1f7d87bc82362d61dfb9bd1a\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
+                                          "thumbnail":  "/files/download?file=imageshop%3A%2F%2F6355929%3Fsubpath%3D34a756db-105f-4483-8b2f-b25072c62499.png\u0026filetoken=1799539200.9d1ca2560e238758400864db8960208877b6a07c9a43445c0e2e75f860c6a0e0\u0026productionId=25158\u0026attachmentId=192973\u0026preview",
                                           "branchOffice":  "Asker kommune",
                                           "academicYears":  [
                                                                 {
@@ -43217,5 +42693,5 @@
                ],
     "hasMore":  false,
     "loaded":  2000,
-    "hentTidspunkt":  "2026-12-09T07:32:30Z"
+    "hentTidspunkt":  "2026-12-10T07:32:58Z"
 }
